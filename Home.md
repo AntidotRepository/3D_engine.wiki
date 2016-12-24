@@ -13,3 +13,6 @@ Thread 3:
 
 Thread 4:
 -> Print on screen. Should have (nearly) only one function... The one to draw!
+
+Thread 5:
+-> Handle user events.
